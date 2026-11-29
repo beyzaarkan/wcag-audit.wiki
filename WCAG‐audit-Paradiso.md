@@ -171,3 +171,15 @@ Ik heb de website van Paradiso getest met VoiceOver op mijn MacBook. Hierbij heb
 
 **Conclusie:**
 De geteste onderdelen zijn goed te begrijpen met een screenreader. Belangrijke informatie over concerten is ook beschikbaar voor bezoekers die de website niet kunnen zien.
+
+## Eindconclusie
+
+Uit mijn WCAG-audit blijkt dat de website van Paradiso op verschillende onderdelen goed toegankelijk is, maar dat er ook verbeterpunten zijn.
+
+De toetsenbordnavigatie werkt goed bij de geteste onderdelen, de focus is zichtbaar en belangrijke informatie wordt correct voorgelezen door VoiceOver.
+
+Toch zijn er verbeterpunten op het gebied van kleurcontrast, de volgorde van headings en het vergroten van de website. Bij het inzoomen worden bijvoorbeeld de titels ‘Paradiso’ en ‘Programma’ gedeeltelijk afgesneden.
+
+Door deze verbeterpunten aan te pakken, kan Paradiso de website toegankelijker maken voor bezoekers met verschillende beperkingen.
+
+Door zowel Lighthouse als handmatige tests te gebruiken, heb ik een beter beeld gekregen van de toegankelijkheid van de website. Deze tests geven inzicht in de toegankelijkheid, maar garanderen niet dat de volledige website aan alle WCAG-richtlijnen voldoet.
