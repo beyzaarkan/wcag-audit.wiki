@@ -68,3 +68,33 @@ body {
 ```
 
 Dit is een voorbeeld van een mogelijke kleurencombinatie. Na de aanpassing moet het contrast opnieuw worden getest.
+
+### Onjuiste volgorde van headings
+
+Uit de Lighthouse-test blijkt dat de headings niet in een logische volgorde staan. De tekst '58 jaar concerten, clubnachten en cultuur' is bijvoorbeeld een `h3`.
+
+Wanneer headingniveaus worden overgeslagen, kan het voor gebruikers van een screenreader moeilijker zijn om de structuur van de website te begrijpen.
+
+<img width="717" height="328" alt="Scherm­afbeelding 2026-11-29 om 22 41 08" src="https://github.com/user-attachments/assets/359e8cc0-f966-4050-acfa-0ceb1fffd29d" />
+
+**Oplossing:**
+De headings moeten in een logische volgorde worden geplaatst, zonder niveaus over te slaan. Omdat de tekst onder het logo eerder een beschrijving dan een kop is, kan hiervoor ook een `p`-element worden gebruikt.
+
+```html
+<p>58 jaar concerten, clubnachten en <a href="...">cultuur</a></p>
+```
+
+De oorspronkelijke vormgeving kan met CSS behouden blijven.
+
+### Positieve uitkomsten (Passed audits)
+
+Naast de gevonden problemen zijn er ook 21 controles die de website heeft doorstaan. De volgende positieve uitkomsten vielen mij op:
+
+- **ARIA-attributen:** De gecontroleerde ARIA-attributen hebben geldige waarden en passen bij de rollen van de elementen.
+- **Inzoomen:** De website blokkeert het inzoomen niet. Dit is prettig voor mensen die moeite hebben met het lezen van kleine teksten.
+- **Herkenbare links:** Links zijn niet alleen herkenbaar aan hun kleur, maar bijvoorbeeld ook aan een onderstreping.
+- **Touch targets:** De gecontroleerde klikbare elementen zijn groot genoeg en hebben voldoende ruimte tussen elkaar.
+- **Main landmark:** De website bevat een main landmark, waardoor gebruikers van een screenreader gemakkelijker naar de hoofdinhoud kunnen navigeren.
+
+<img width="724" height="751" alt="Scherm­afbeelding 2026-11-29 om 22 44 30" src="https://github.com/user-attachments/assets/f303b819-80c1-4b2b-bd80-99623285e463" />
+<img width="723" height="291" alt="Scherm­afbeelding 2026-11-29 om 22 45 25" src="https://github.com/user-attachments/assets/5e32eb55-11dc-4849-be04-f961984a983f" />
