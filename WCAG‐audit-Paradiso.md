@@ -140,3 +140,19 @@ De geteste zoekfunctionaliteit is zonder muis te bedienen.
 
 <img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 11 07" src="https://github.com/user-attachments/assets/e6e479aa-871f-4270-a7aa-d8e8fbb429b9" />
 <img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 10 15" src="https://github.com/user-attachments/assets/e737b39c-8c99-4f6f-bf6d-e8983b02b30e" />
+
+### Tekst vergroten tot 200% (WCAG 1.4.4)
+
+Ik heb de website in Chrome vergroot tot 200% om te controleren of de inhoud leesbaar en toegankelijk blijft.
+
+**Bevindingen:**
+- De titels ‘Paradiso’ en ‘Programma’ worden afgekapt. Ook bij horizontaal scrollen zijn beide titels niet volledig zichtbaar, waardoor een deel van de tekst verloren gaat.
+- De navigatie past zich aan de beschikbare schermruimte aan.
+- Het programmaoverzicht past zich goed aan. De datums, artiestennamen, beschrijvingen en tijden blijven leesbaar zonder elkaar te overlappen.
+
+**Verbeterpunt:**
+De grote titels responsive maken, zodat deze ook bij 200% zoom volledig zichtbaar blijven.
+
+<img width="2047" height="1331" alt="download (6)" src="https://github.com/user-attachments/assets/0228bc20-933f-47ab-86bb-011cc296ea5f" />
+<img width="2047" height="1331" alt="download (7)" src="https://github.com/user-attachments/assets/b50c1611-f1be-4c7f-b939-2b00509680f7" />
+<img width="2047" height="1331" alt="download (8)" src="https://github.com/user-attachments/assets/a82ec4ae-f926-4a42-ab68-8f9b388aa5e7" />
