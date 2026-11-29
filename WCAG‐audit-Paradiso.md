@@ -98,3 +98,45 @@ Naast de gevonden problemen zijn er ook 21 controles die de website heeft doorst
 
 <img width="724" height="751" alt="Scherm­afbeelding 2026-11-29 om 22 44 30" src="https://github.com/user-attachments/assets/f303b819-80c1-4b2b-bd80-99623285e463" />
 <img width="723" height="291" alt="Scherm­afbeelding 2026-11-29 om 22 45 25" src="https://github.com/user-attachments/assets/5e32eb55-11dc-4849-be04-f961984a983f" />
+
+### Toetsenbordnavigatie en focus
+
+Ik heb met de Tab-toets door de website genavigeerd. De geteste interactieve elementen zijn bereikbaar met het toetsenbord en hebben een zichtbare blauwe focus-indicator. De focusvolgorde is bij de geteste onderdelen logisch.
+
+Bij het starten van de toetsenbordnavigatie verschijnt geen skiplink. Een skiplink zou gebruikers helpen om de navigatie over te slaan en direct naar de hoofdinhoud te gaan.
+
+<img width="122" height="67" alt="Scherm­afbeelding 2026-11-29 om 22 51 46" src="https://github.com/user-attachments/assets/10d9169b-abea-41e1-a736-caede1b22460" />
+
+<img width="250" alt="Zichtbare focus-indicator rondom de concertkaart van Mattiel" src="https://github.com/user-attachments/assets/f0136200-900b-4e25-8fa9-c4e7d1677133" />
+
+<img width="620" height="95" alt="Scherm­afbeelding 2026-11-29 om 22 54 52" src="https://github.com/user-attachments/assets/f43b13d4-050f-49b8-9cee-91f756c25f23" />
+
+<img width="1470" height="324" alt="Scherm­afbeelding 2026-11-29 om 22 53 45" src="https://github.com/user-attachments/assets/bfb1f649-eb62-41f6-9ad9-de0c0e79ab65" />
+
+### Menu bedienen met het toetsenbord
+
+Ik heb getest of het menu zonder muis bediend kan worden.
+
+- Het menu opent met Enter.
+- Met Tab en Shift + Tab kan ik door het menu navigeren.
+- De focus-indicator is zichtbaar bij de geteste menulinks.
+- Het menu kan gesloten worden door op Enter te drukken bij de knop 'Sluiten'.
+
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 04 00" src="https://github.com/user-attachments/assets/e8431494-d277-4ac4-a452-cbdbdaf8ffab" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 04 34" src="https://github.com/user-attachments/assets/f320782e-59ae-41f0-a55e-3e667100b073" />
+
+
+**Verbeterpunt:** Het menu sluit niet met de Escape-toets. Het toevoegen van deze functionaliteit zou de bediening met het toetsenbord gebruiksvriendelijker maken.
+
+### Zoekfunctie bedienen met het toetsenbord
+
+- De zoekfunctie opent met Enter.
+- Het zoekveld krijgt automatisch focus, waardoor ik direct kan typen.
+- De zoekresultaten zijn bereikbaar met Tab.
+- De focus-indicator is zichtbaar bij de zoekresultaten.
+- Een zoekresultaat kan geopend worden met Enter.
+
+De geteste zoekfunctionaliteit is zonder muis te bedienen.
+
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 11 07" src="https://github.com/user-attachments/assets/e6e479aa-871f-4270-a7aa-d8e8fbb429b9" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 10 15" src="https://github.com/user-attachments/assets/e737b39c-8c99-4f6f-bf6d-e8983b02b30e" />
