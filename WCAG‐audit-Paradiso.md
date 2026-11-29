@@ -156,3 +156,18 @@ De grote titels responsive maken, zodat deze ook bij 200% zoom volledig zichtbaa
 <img width="2047" height="1331" alt="download (6)" src="https://github.com/user-attachments/assets/0228bc20-933f-47ab-86bb-011cc296ea5f" />
 <img width="2047" height="1331" alt="download (7)" src="https://github.com/user-attachments/assets/b50c1611-f1be-4c7f-b939-2b00509680f7" />
 <img width="2047" height="1331" alt="download (8)" src="https://github.com/user-attachments/assets/a82ec4ae-f926-4a42-ab68-8f9b388aa5e7" />
+
+## Screenreadertest (VoiceOver)
+
+Ik heb de website van Paradiso getest met VoiceOver op mijn MacBook. Hierbij heb ik gecontroleerd of de informatie op de website goed wordt voorgelezen.
+
+**Bevindingen:**
+- De navigatielinks worden correct voorgelezen, inclusief het kopniveau.
+- Bij de concertkaarten worden de artiestennaam, locatie en aanvangstijd voorgelezen. Ook wordt vermeld wanneer een concert is uitverkocht.
+- In het programmaoverzicht worden de artiestennaam, omschrijving en aanvangstijd voorgelezen.
+
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 24 40" src="https://github.com/user-attachments/assets/ae869595-d941-4e62-b0d3-26c47333a2d4" />
+<img width="1470" height="956" alt="Scherm­afbeelding 2026-11-29 om 23 25 08" src="https://github.com/user-attachments/assets/d5d28dd2-2831-4433-be50-b2ceb5c23b2b" />
+
+**Conclusie:**
+De geteste onderdelen zijn goed te begrijpen met een screenreader. Belangrijke informatie over concerten is ook beschikbaar voor bezoekers die de website niet kunnen zien.
